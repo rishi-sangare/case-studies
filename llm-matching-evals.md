@@ -22,7 +22,7 @@ flowchart LR
 ## Evaluation work
 | Finding | Result |
 |---|---|
-| Request filters were silently deleting 68% of the "ideal" answers in the golden set | Rebuilt a filter-aware golden set. The search did not change, the measurement did. On the same outputs, recall@10 was **0.57, not 0.19** (EN), and hits@10 was **6.6, not 2.2** (JP) |
+| Search and ranking needed a trustworthy measure | Built the test sets and automated checks, in English and Japanese |
 | Clarifying questions were often degenerate | **85% → 0%** degenerate questions, visa over-triggering **90% → 0%**, options per question **3.3 → 5.9** (72 live scenarios) |
 | English answer options in Japanese sessions | **16/16 → 0/16** |
 | Elasticsearch boost tuning | +6.8 pp on train, ≤1 pp on holdout: **tuning didn't generalize.** Retrieval depth was the real lever |
